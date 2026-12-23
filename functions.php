@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 define( 'HR_VERSION', '1.0.0' );
 require_once get_template_directory() . '/inc/default-data.php';
@@ -37,7 +37,7 @@ function hr_customizer( $wp_customize ) {
 		'hr_phone'        => array( 'Phone (display)', '' ),
 		'hr_email'        => array( 'Contact email', '' ),
 		'hr_hero_title'   => array( 'Homepage hero title', '10 Days of Faith, Learning, Discovery and Friendship' ),
-		'hr_hero_text'    => array( 'Homepage hero text', 'A Haramain youth development programme in Makkah and Madinah for UK Muslim students aged 12–15 — returning home with stronger faith, identity, confidence, independence and social responsibility.' ),
+		'hr_hero_text'    => array( 'Homepage hero text', 'A Haramain youth development programme in Makkah and Madinah for UK Muslim students aged 12â€“15 â€” returning home with stronger faith, identity, confidence, independence and social responsibility.' ),
 		'hr_dates_note'   => array( 'Dates & Prices note', 'Dates and fees are to be confirmed. Register your interest and we will contact you as soon as they are released.' ),
 		'hr_fee_note'     => array( 'What the fee includes (only add confirmed items)', '' ),
 		'hr_apply_url'    => array( 'Apply / register-interest URL (leave blank for Contact page)', '' ),
@@ -101,8 +101,12 @@ add_action( 'after_switch_theme', 'hr_activate' );
 function hr_apply_url() {
 	$url = hr_option( 'hr_apply_url', '' );
 	if ( $url ) { return $url; }
-	$page = get_page_by_title( 'Contact / Apply' );
-	return $page ? get_permalink( $page ) : home_url( '/contact-apply/' );
+	foreach ( array( 'Contact / Apply', 'Booking', 'Contact us', 'Contact' ) as $title ) {
+		$page = get_page_by_path( sanitize_title( $title ) );
+		if ( ! $page ) { $page = get_page_by_title( $title ); }
+		if ( $page ) { return get_permalink( $page ); }
+	}
+	return home_url( '/contact-apply/' );
 }
 
 function hr_excerpt_length() { return 24; }
@@ -121,7 +125,7 @@ function hr_handle_enquiry() {
 	$msg   = sanitize_textarea_field( wp_unslash( $_POST['message'] ?? '' ) );
 	$to    = hr_option( 'hr_email', get_option( 'admin_email' ) );
 	$body  = "Parent/guardian: $name\nEmail: $email\nPhone: $phone\nChild age: $age\n\nMessage:\n$msg";
-	$sent  = wp_mail( $to, 'Haramain Retreats enquiry — ' . $name, $body, array( 'Reply-To: ' . $email ) );
+	$sent  = wp_mail( $to, 'Haramain Retreats enquiry â€” ' . $name, $body, array( 'Reply-To: ' . $email ) );
 	wp_safe_redirect( add_query_arg( 'enquiry', $sent ? 'sent' : 'error', wp_get_referer() ) ); exit;
 }
 add_action( 'admin_post_nopriv_hr_enquiry', 'hr_handle_enquiry' );
@@ -140,3 +144,4 @@ function hr_sites_shortcode( $atts ) {
 	return ob_get_clean();
 }
 add_shortcode( 'haramain_sites', 'hr_sites_shortcode' );
+
