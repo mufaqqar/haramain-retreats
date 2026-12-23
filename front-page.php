@@ -32,45 +32,52 @@ get_header(); ?>
 	</div>
 </section>
 
+<section class="objective-band">
+	<div class="wrap">
+		<div class="reveal">
+			<p class="eyebrow"><?php esc_html_e( 'The purpose', 'haramain-retreats' ); ?></p>
+			<h2><?php esc_html_e( 'A journey that stays with them long after they return home.', 'haramain-retreats' ); ?></h2>
+			<p><?php esc_html_e( 'The Haramain Youth Development Programme is designed to help young British Muslims return home with more than memories. Every day is shaped to build character, belonging and confidence — grounded in the sacred atmosphere of Makkah and Madinah.', 'haramain-retreats' ); ?></p>
+		</div>
+		<div class="objective-points reveal">
+			<div class="objective-point"><span class="num">01</span><div><h3><?php esc_html_e( 'Stronger faith & identity', 'haramain-retreats' ); ?></h3><p><?php esc_html_e( 'A deeper connection to worship, Qur\'an and Muslim identity in the UK.', 'haramain-retreats' ); ?></p></div></div>
+			<div class="objective-point"><span class="num">02</span><div><h3><?php esc_html_e( 'Confidence & independence', 'haramain-retreats' ); ?></h3><p><?php esc_html_e( 'Age-appropriate experiences that encourage responsibility, resilience and growth.', 'haramain-retreats' ); ?></p></div></div>
+			<div class="objective-point"><span class="num">03</span><div><h3><?php esc_html_e( 'Friendship & social responsibility', 'haramain-retreats' ); ?></h3><p><?php esc_html_e( 'Meaningful friendships and a sense of responsibility to community and others.', 'haramain-retreats' ); ?></p></div></div>
+		</div>
+	</div>
+</section>
+
 <section class="section wrap">
 	<div class="section-head reveal">
-		<p class="eyebrow dark"><?php esc_html_e( 'Designed to grow with you', 'haramain-retreats' ); ?></p>
+		<p class="eyebrow dark"><?php esc_html_e( 'The SECE framework', 'haramain-retreats' ); ?></p>
 		<h2 class="section-title"><?php esc_html_e( 'One programme, four pillars', 'haramain-retreats' ); ?></h2>
-		<p class="section-intro"><?php esc_html_e( 'Our SECE framework — Spiritual, Educational, Cultural and Entertainment & Enrichment — shapes every day in Makkah and Madinah, balancing worship, learning, heritage and friendship.', 'haramain-retreats' ); ?></p>
+		<p class="section-intro"><?php esc_html_e( 'Spiritual, Educational, Cultural and Entertainment & Enrichment shape every day in Makkah and Madinah — balancing worship, learning, heritage and friendship.', 'haramain-retreats' ); ?></p>
 	</div>
-	<div class="card-grid four">
-		<article class="pillar reveal">
-			<div class="pillar-top">
-				<div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v4M8 7h8l-1 4H9L8 7Z"/><path d="M12 11v7M8 21h8"/></svg></div>
-				<span class="pct">35%</span>
-			</div>
-			<h3><?php esc_html_e( 'S — Spiritual', 'haramain-retreats' ); ?></h3>
-			<p><?php esc_html_e( 'Faith and identity: Umrah, Salah, du\'a and dhikr, Qur\'an recitation and reflection, Islamic character, Muslim identity in the UK and personal spiritual journals.', 'haramain-retreats' ); ?></p>
-		</article>
-		<article class="pillar reveal">
-			<div class="pillar-top">
-				<div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4.5h10a2 2 0 0 1 2 2V20H7a2 2 0 0 0-2 2V4.5Z"/><path d="M5 18.5A2.5 2.5 0 0 1 7.5 16H17"/></svg></div>
-				<span class="pct">30%</span>
-			</div>
-			<h3><?php esc_html_e( 'E — Educational', 'haramain-retreats' ); ?></h3>
-			<p><?php esc_html_e( 'Knowledge and skills: Seerah, Islamic history and civilisation, practical Arabic, quizzes, research projects and the responsibilities of young Muslims.', 'haramain-retreats' ); ?></p>
-		</article>
-		<article class="pillar reveal">
-			<div class="pillar-top">
-				<div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
-				<span class="pct">20%</span>
-			</div>
-			<h3><?php esc_html_e( 'C — Cultural', 'haramain-retreats' ); ?></h3>
-			<p><?php esc_html_e( 'Heritage and discovery: historical sites, museums, Saudi culture and hospitality, Arabic calligraphy, traditional food, local markets and the heritage of Makkah and Madinah.', 'haramain-retreats' ); ?></p>
-		</article>
-		<article class="pillar reveal">
-			<div class="pillar-top">
-				<div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10Z"/></svg></div>
-				<span class="pct">15%</span>
-			</div>
-			<h3><?php esc_html_e( 'E — Entertainment', 'haramain-retreats' ); ?></h3>
-			<p><?php esc_html_e( 'Fun and friendship: sports and recreation, team-building challenges, storytelling competitions and creative workshops that build confidence and belonging.', 'haramain-retreats' ); ?></p>
-		</article>
+	<div class="program-links">
+		<a class="program-link reveal" href="<?php echo esc_url( home_url( '/spiritual-program/' ) ); ?>">
+			<span class="pct">35%</span>
+			<h3><?php esc_html_e( 'Spiritual', 'haramain-retreats' ); ?></h3>
+			<p><?php esc_html_e( 'Umrah, Salah, du\'a, dhikr, Qur\'an reflection, character and personal spiritual journals.', 'haramain-retreats' ); ?></p>
+			<span class="arrow"><?php esc_html_e( 'Explore Spiritual', 'haramain-retreats' ); ?> →</span>
+		</a>
+		<a class="program-link reveal" href="<?php echo esc_url( home_url( '/educational-program/' ) ); ?>">
+			<span class="pct">30%</span>
+			<h3><?php esc_html_e( 'Educational', 'haramain-retreats' ); ?></h3>
+			<p><?php esc_html_e( 'Seerah, Islamic history, practical Arabic, quizzes and meaningful research projects.', 'haramain-retreats' ); ?></p>
+			<span class="arrow"><?php esc_html_e( 'Explore Educational', 'haramain-retreats' ); ?> →</span>
+		</a>
+		<a class="program-link reveal" href="<?php echo esc_url( home_url( '/cultural-program/' ) ); ?>">
+			<span class="pct">20%</span>
+			<h3><?php esc_html_e( 'Cultural', 'haramain-retreats' ); ?></h3>
+			<p><?php esc_html_e( 'Historical sites, museums, Saudi culture, calligraphy, food, markets and heritage.', 'haramain-retreats' ); ?></p>
+			<span class="arrow"><?php esc_html_e( 'Explore Cultural', 'haramain-retreats' ); ?> →</span>
+		</a>
+		<a class="program-link reveal" href="<?php echo esc_url( home_url( '/entertainment-program/' ) ); ?>">
+			<span class="pct">15%</span>
+			<h3><?php esc_html_e( 'Entertainment', 'haramain-retreats' ); ?></h3>
+			<p><?php esc_html_e( 'Sports, team-building, storytelling, and creative workshops that build friendship.', 'haramain-retreats' ); ?></p>
+			<span class="arrow"><?php esc_html_e( 'Explore Entertainment', 'haramain-retreats' ); ?> →</span>
+		</a>
 	</div>
 </section>
 
