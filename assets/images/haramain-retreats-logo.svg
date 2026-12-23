@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Haramain Retreats">
+  <rect width="900" height="360" fill="#fffaf0"/>
+  <g fill="none" stroke="#c9a227" stroke-width="7">
+    <path d="M70 285 V150 Q70 75 145 35 Q220 75 220 150 V285"/>
+    <path d="M185 285 V160 Q185 95 250 60 Q315 95 315 160 V285"/>
+  </g>
+  <path d="M92 285 V155 Q92 92 145 58 Q198 92 198 155 V285 Z" fill="#0b3d2e"/>
+  <rect x="112" y="185" width="68" height="72" fill="#111"/>
+  <rect x="112" y="202" width="68" height="10" fill="#c9a227"/>
+  <g fill="none" stroke="#c9a227" stroke-width="5">
+    <path d="M218 285 v-38 q32-42 64 0 v38"/>
+    <path d="M250 205 v-28"/><circle cx="250" cy="168" r="7" fill="#c9a227"/>
+    <path d="M292 285 V185"/><path d="M282 205 h20"/>
+  </g>
+  <path d="M45 300 Q190 268 340 300" fill="none" stroke="#c9a227" stroke-width="6" stroke-linecap="round"/>
+  <text x="380" y="165" font-family="Georgia,serif" font-size="82" fill="#0b3d2e">Haramain</text>
+  <text x="382" y="238" font-family="Georgia,serif" font-size="72" fill="#a9861d">Retreats</text>
+  <text x="385" y="285" font-family="Arial,sans-serif" font-size="21" letter-spacing="5" fill="#0b3d2e">FAITH · LEARNING · DISCOVERY</text>
+</svg>

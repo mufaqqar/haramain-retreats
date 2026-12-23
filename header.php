@@ -5,6 +5,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <head>
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="<?php echo esc_url( get_template_directory_uri() . '/assets/images/favicon.png' ); ?>" type="image/png">
 <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
@@ -17,17 +18,16 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <header class="site-header">
 	<div class="wrap header-inner">
 		<div class="brand">
-			<?php if ( has_custom_logo() ) : ?>
+			<?php
+			$svg_logo = get_template_directory_uri() . '/assets/images/haramain-retreats-logo.svg';
+			if ( file_exists( get_template_directory() . '/assets/images/haramain-retreats-logo.svg' ) ) : ?>
+				<a class="site-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'Haramain Retreats home', 'haramain-retreats' ); ?>">
+					<img src="<?php echo esc_url( $svg_logo ); ?>" alt="<?php esc_attr_e( 'Haramain Retreats', 'haramain-retreats' ); ?>" width="220" height="56">
+				</a>
+			<?php elseif ( has_custom_logo() ) : ?>
 				<?php the_custom_logo(); ?>
 			<?php else : ?>
-				<a class="brand-text" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'Haramain Retreats home', 'haramain-retreats' ); ?>">
-					<span class="brand-mark" aria-hidden="true">
-						<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-							<path d="M12 3L13.8 8.2L19 10L13.8 11.8L12 17L10.2 11.8L5 10L10.2 8.2L12 3Z" fill="currentColor" opacity=".9"/>
-							<path d="M12 7.2C9.2 7.2 7 9.5 7 12.3V18H17V12.3C17 9.5 14.8 7.2 12 7.2Z" stroke="currentColor" stroke-width="1.2"/>
-							<path d="M9 18V20M15 18V20M7 18H17" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-						</svg>
-					</span>
+				<a class="brand-text" href="<?php echo esc_url( home_url( '/' ) ); ?>">
 					<span><strong>Haramain</strong><small><?php esc_html_e( 'Retreats', 'haramain-retreats' ); ?></small></span>
 				</a>
 			<?php endif; ?>
