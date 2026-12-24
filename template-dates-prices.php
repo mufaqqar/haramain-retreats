@@ -1,12 +1,12 @@
 ﻿<?php
-/* Template Name: Dates & Prices */
+/* Template Name: Term Dates & Prices */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 get_header(); ?>
 <section class="page-hero">
 	<div class="wrap">
 		<p class="eyebrow"><?php esc_html_e( 'Haramain Youth Development Programme', 'haramain-retreats' ); ?></p>
-		<h1><?php esc_html_e( 'Dates & Prices', 'haramain-retreats' ); ?></h1>
-		<p class="lead"><?php echo esc_html( hr_option( 'hr_dates_note', 'Dates and fees are to be confirmed. Register your interest and we will contact you as soon as they are released.' ) ); ?></p>
+		<h1><?php esc_html_e( 'Term Dates & Prices', 'haramain-retreats' ); ?></h1>
+		<p class="lead"><?php echo esc_html( hr_option( 'hr_dates_note', 'Term dates and fees are to be confirmed. Register your interest and we will contact you as soon as they are released.' ) ); ?></p>
 	</div>
 </section>
 <section class="section wrap narrow">
@@ -18,7 +18,7 @@ get_header(); ?>
 
 	<div id="dates" class="accordion reveal">
 		<details open>
-			<summary><?php esc_html_e( 'Haramain Youth Development Programme: Ages 12–15 | Dates & Prices', 'haramain-retreats' ); ?></summary>
+			<summary><?php esc_html_e( 'Haramain Youth Development Programme: Ages 12–15 | Term Dates & Prices', 'haramain-retreats' ); ?></summary>
 			<div class="table-scroll">
 				<table>
 					<thead>
@@ -39,8 +39,7 @@ get_header(); ?>
 					</tbody>
 				</table>
 			</div>
-			<p style="margin-top:1.25rem;"><a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Register Interest', 'haramain-retreats' ); ?></a></p>
-			<p class="small"><?php esc_html_e( 'Client confirmation required before publishing: replace this row only when dates and fees are confirmed in writing. Do not publish unconfirmed prices.', 'haramain-retreats' ); ?></p>
+			<p style="margin-top:1.25rem;"><a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Apply Now', 'haramain-retreats' ); ?></a></p>
 		</details>
 	</div>
 
@@ -51,7 +50,7 @@ get_header(); ?>
 			<p class="muted"><?php echo esc_html( $fee ); ?></p>
 		<?php else : ?>
 			<div class="notice-inline">
-				<p style="margin:0;"><strong><?php esc_html_e( 'To be confirmed by Haramain Retreats.', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Items such as programme delivery, accommodation, meals, excursions, airport transfers, visa, flights and travel insurance should only be listed here once confirmed in writing.', 'haramain-retreats' ); ?></p>
+				<p style="margin:0;"><?php esc_html_e( 'Details of what the fee includes will be published here once confirmed. Inclusions such as programme delivery, accommodation, meals, excursions, airport transfers, visa, flights and travel insurance will be confirmed in writing.', 'haramain-retreats' ); ?></p>
 			</div>
 		<?php endif; ?>
 	</div>

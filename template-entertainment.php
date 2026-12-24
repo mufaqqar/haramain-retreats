@@ -1,5 +1,5 @@
 ﻿<?php
-/* Template Name: Entertainment Program */
+/* Template Name: Entertainment Programme */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 get_header(); ?>
 <section class="page-hero">
@@ -24,14 +24,14 @@ get_header(); ?>
 		</div>
 		<aside class="side-card reveal">
 			<p class="eyebrow dark"><?php esc_html_e( 'Programme pillar', 'haramain-retreats' ); ?></p>
-			<h3><?php esc_html_e( 'Entertainment (15%)', 'haramain-retreats' ); ?></h3>
+			<h3><?php esc_html_e( 'Entertainment & Enrichment (15%)', 'haramain-retreats' ); ?></h3>
 			<p class="muted" style="margin-bottom:1rem;"><?php esc_html_e( 'Positive, age-appropriate fun that builds friendships and rounds out the programme.', 'haramain-retreats' ); ?></p>
 			<ul>
-				<li><a href="<?php echo esc_url( home_url( '/spiritual-program/' ) ); ?>"><?php esc_html_e( 'Spiritual program', 'haramain-retreats' ); ?></a></li>
-				<li><a href="<?php echo esc_url( home_url( '/educational-program/' ) ); ?>"><?php esc_html_e( 'Educational program', 'haramain-retreats' ); ?></a></li>
-				<li><a href="<?php echo esc_url( home_url( '/cultural-program/' ) ); ?>"><?php esc_html_e( 'Cultural program', 'haramain-retreats' ); ?></a></li>
+				<li><a href="<?php echo esc_url( home_url( '/spiritual-program/' ) ); ?>"><?php esc_html_e( 'Spiritual Programme', 'haramain-retreats' ); ?></a></li>
+				<li><a href="<?php echo esc_url( home_url( '/educational-program/' ) ); ?>"><?php esc_html_e( 'Educational Programme', 'haramain-retreats' ); ?></a></li>
+				<li><a href="<?php echo esc_url( home_url( '/cultural-program/' ) ); ?>"><?php esc_html_e( 'Cultural Programme', 'haramain-retreats' ); ?></a></li>
 			</ul>
-			<a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Register Interest', 'haramain-retreats' ); ?></a>
+			<a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Apply', 'haramain-retreats' ); ?></a>
 		</aside>
 	</div>
 </section>

@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 				<?php $email = hr_option( 'hr_email', '' ); if ( $email ) : ?>
 					<p><a href="mailto:<?php echo esc_attr( $email ); ?>"><?php echo esc_html( $email ); ?></a></p>
 				<?php else : ?>
-					<p class="small" style="color:#b7cdc2;"><?php esc_html_e( 'Contact email: to be confirmed (set in Customizer).', 'haramain-retreats' ); ?></p>
+					<p class="small" style="color:#b7cdc2;"><?php esc_html_e( 'Contact email will be confirmed once available.', 'haramain-retreats' ); ?></p>
 				<?php endif; ?>
 				<?php $phone = hr_option( 'hr_phone', '' ); if ( $phone ) : ?>
 					<p><?php echo esc_html( $phone ); ?></p>

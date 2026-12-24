@@ -18,8 +18,6 @@ get_header(); ?>
 			<?php esc_html_e( 'Sorry, the enquiry could not be sent. Please email us directly', 'haramain-retreats' ); ?>
 			<?php $email = hr_option( 'hr_email', '' ); if ( $email ) : ?>
 				<?php esc_html_e( 'at', 'haramain-retreats' ); ?> <a href="mailto:<?php echo esc_attr( $email ); ?>"><?php echo esc_html( $email ); ?></a>.
-			<?php else : ?>
-				<?php esc_html_e( '(contact email to be confirmed in Customizer).', 'haramain-retreats' ); ?>
 			<?php endif; ?>
 		</p>
 	<?php endif; ?>
@@ -40,7 +38,6 @@ get_header(); ?>
 		<div>
 			<button class="btn btn-gold btn-large" type="submit"><?php esc_html_e( 'Send Enquiry', 'haramain-retreats' ); ?></button>
 		</div>
-		<p class="small"><?php esc_html_e( 'This form emails the site admin / Customizer contact email. Install and test SMTP before launch. Please do not submit passport, medical or payment details through this form.', 'haramain-retreats' ); ?></p>
 	</form>
 </section>
 <?php get_footer(); ?>
