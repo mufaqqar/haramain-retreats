@@ -37,7 +37,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 				wp_nav_menu( array( 'theme_location' => 'footer', 'container' => false, 'menu_class' => 'footer-menu', 'depth' => 1 ) );
 			} else {
 				echo '<ul class="footer-menu">';
-				foreach ( array( 'About us', 'Programme', 'Dates & Prices', 'Historical Sites', 'FAQs', 'Safeguarding', 'Booking', 'Contact us', 'Contact / Apply' ) as $title ) {
+				foreach ( array( 'About us', 'Programme', 'Term Dates & Fees', 'Historical Sites', 'FAQs', 'Safeguarding', 'Contact us' ) as $title ) {
 					$p = get_page_by_title( $title );
 					if ( $p ) { echo '<li><a href="' . esc_url( get_permalink( $p ) ) . '">' . esc_html( $title ) . '</a></li>'; }
 				}

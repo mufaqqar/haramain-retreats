@@ -33,14 +33,19 @@ function hr_option( $key, $default = '' ) {
 function hr_customizer( $wp_customize ) {
 	$wp_customize->add_section( 'hr_site', array( 'title' => __( 'Haramain Retreats Settings', 'haramain-retreats' ), 'priority' => 30 ) );
 	$fields = array(
-		'hr_announcement' => array( 'Announcement bar text', 'Applications of interest are now open for the Haramain Youth Development Programme.' ),
-		'hr_phone'        => array( 'Phone (display)', '' ),
-		'hr_email'        => array( 'Contact email', '' ),
-		'hr_hero_title'   => array( 'Homepage hero title', '10 Days of Faith, Learning, Discovery and Friendship' ),
-		'hr_hero_text'    => array( 'Homepage hero text', 'A Haramain youth development programme in Makkah and Madinah for UK Muslim students aged 12â€“15 â€” returning home with stronger faith, identity, confidence, independence and social responsibility.' ),
-		'hr_dates_note'   => array( 'Dates & Prices note', 'Dates and fees are to be confirmed. Register your interest and we will contact you as soon as they are released.' ),
-		'hr_fee_note'     => array( 'What the fee includes (only add confirmed items)', '' ),
-		'hr_apply_url'    => array( 'Apply / register-interest URL (leave blank for Contact page)', '' ),
+		'hr_announcement'          => array( 'Announcement bar text', 'Applications of interest are now open for the Haramain Youth Development Programme.' ),
+		'hr_phone'                 => array( 'Phone (display)', '' ),
+		'hr_email'                 => array( 'Contact email', '' ),
+		'hr_hero_title'            => array( 'Homepage hero title', '10 Days of Faith, Learning, Discovery and Friendship' ),
+		'hr_hero_text'             => array( 'Homepage hero text', 'A Haramain youth development programme in Makkah and Madinah for UK Muslim students aged 12–15 — returning home with stronger faith, identity, confidence, independence and social responsibility.' ),
+		'hr_dates_note'            => array( 'Dates & Prices note', 'Dates and fees are to be confirmed. Register your interest and we will contact you as soon as they are released.' ),
+		'hr_fee_note'              => array( 'What the fee includes (only add confirmed items)', '' ),
+		'hr_safeguarding_contact'  => array( 'Safeguarding contact name/role', '' ),
+		'hr_term_dates'            => array( 'Term dates (editable)', '' ),
+		'hr_fee_amount'            => array( 'Fee amount (editable)', '' ),
+		'hr_scholarship_info'      => array( 'Scholarships / bursaries info (editable)', '' ),
+		'hr_application_form_url'  => array( 'Application form URL', '' ),
+		'hr_apply_url'             => array( 'Apply / register-interest URL (leave blank for Contact page)', '' ),
 	);
 	foreach ( $fields as $key => $field ) {
 		$wp_customize->add_setting( $key, array( 'default' => $field[1], 'sanitize_callback' => 'sanitize_text_field' ) );
@@ -55,7 +60,7 @@ function hr_post_types() {
 		'labels' => array( 'name' => 'Historical Sites', 'singular_name' => 'Historical Site' ),
 		'public' => true, 'has_archive' => true, 'menu_icon' => 'dashicons-location-alt',
 		'supports' => array( 'title', 'editor', 'excerpt', 'thumbnail', 'page-attributes' ),
-		'rewrite' => array( 'slug' => 'historical-sites' ), 'show_in_rest' => true,
+		'rewrite' => array( 'slug' => 'historical-site' ), 'show_in_rest' => true,
 	) );
 	register_taxonomy( 'site_city', 'historical_site', array(
 		'labels' => array( 'name' => 'City', 'singular_name' => 'City' ),
@@ -75,10 +80,11 @@ function hr_activate() {
 	if ( ! apply_filters( 'hr_create_pages', true ) ) { return; }
 	$pages = array(
 		'Home' => '', 'Programme' => 'template-programme.php',
-		'Dates & Prices' => 'template-dates-prices.php',
+		'Term Dates & Fees' => 'template-dates-prices.php',
 		'Historical Sites' => 'template-sites.php',
 		'FAQs' => 'template-faqs.php', 'Safeguarding' => '',
 		'Contact / Apply' => 'template-contact.php',
+		'Privacy Policy' => '',
 	);
 	$home_id = 0;
 	foreach ( $pages as $title => $template ) {
@@ -101,7 +107,7 @@ add_action( 'after_switch_theme', 'hr_activate' );
 function hr_apply_url() {
 	$url = hr_option( 'hr_apply_url', '' );
 	if ( $url ) { return $url; }
-	foreach ( array( 'Contact / Apply', 'Booking', 'Contact us', 'Contact' ) as $title ) {
+	foreach ( array( 'Contact / Apply', 'Admissions' ) as $title ) {
 		$page = get_page_by_path( sanitize_title( $title ) );
 		if ( ! $page ) { $page = get_page_by_title( $title ); }
 		if ( $page ) { return get_permalink( $page ); }
@@ -144,4 +150,3 @@ function hr_sites_shortcode( $atts ) {
 	return ob_get_clean();
 }
 add_shortcode( 'haramain_sites', 'hr_sites_shortcode' );
-

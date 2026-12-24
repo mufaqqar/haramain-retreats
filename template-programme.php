@@ -13,7 +13,7 @@ get_header(); ?>
 	<div class="prose reveal">
 		<p class="eyebrow dark"><?php esc_html_e( 'The purpose', 'haramain-retreats' ); ?></p>
 		<h2><?php esc_html_e( 'More than a trip', 'haramain-retreats' ); ?></h2>
-		<p><?php esc_html_e( 'The overall objective is more than performing Umrah or visiting historical sites. It aims to help young British Muslims return home with a stronger sense of faith, identity, confidence, independence and social responsibility.', 'haramain-retreats' ); ?></p>
+		<p><?php esc_html_e( 'The overall objective is more than historical sites or travel. It aims to help young British Muslims return home with a stronger sense of faith, identity, confidence, independence and social responsibility.', 'haramain-retreats' ); ?></p>
 		<?php while ( have_posts() ) : the_post(); if ( trim( get_the_content() ) ) { the_content(); } endwhile; ?>
 	</div>
 

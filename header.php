@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <a class="skip-link" href="#main"><?php esc_html_e( 'Skip to content', 'haramain-retreats' ); ?></a>
 <div class="announcement">
 	<p><?php echo esc_html( hr_option( 'hr_announcement', 'Applications of interest are now open for the Haramain Youth Development Programme.' ) ); ?>
-	<a href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Register interest', 'haramain-retreats' ); ?></a></p>
+	<a href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Apply', 'haramain-retreats' ); ?></a></p>
 </div>
 <header class="site-header">
 	<div class="wrap header-inner">
@@ -47,7 +47,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 				) );
 			} else {
 				echo '<ul class="menu">';
-				$fallback = array( 'About us', 'Programme', 'Spiritual program', 'Educational program', 'Cultural program', 'Entertainment program', 'Dates & Prices', 'Historical Sites', 'FAQs', 'Safeguarding', 'Booking', 'Contact us', 'Contact / Apply' );
+				$fallback = array( 'About us', 'Programme', 'Admissions', 'Safeguarding', 'FAQs', 'Contact us' );
 				$seen = array();
 				foreach ( $fallback as $title ) {
 					$p = get_page_by_path( sanitize_title( $title ) );
@@ -60,7 +60,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 				echo '</ul>';
 			}
 			?>
-			<a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Apply / Enquire', 'haramain-retreats' ); ?></a>
+			<a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Apply', 'haramain-retreats' ); ?></a>
 		</nav>
 	</div>
 </header>
