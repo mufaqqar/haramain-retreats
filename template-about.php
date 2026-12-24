@@ -6,7 +6,7 @@ get_header(); ?>
 	<div class="wrap">
 		<p class="eyebrow"><?php esc_html_e( 'Haramain Retreats', 'haramain-retreats' ); ?></p>
 		<h1><?php the_title(); ?></h1>
-		<p class="lead"><?php esc_html_e( 'A trusted Haramain youth development programme for UK Muslim students aged 12–15, built around faith, learning, discovery and friendship.', 'haramain-retreats' ); ?></p>
+		<p class="lead"><?php esc_html_e( 'A trusted Haramain youth development programme for UK Muslim students aged 12–15, focused on education, faith and personal growth.', 'haramain-retreats' ); ?></p>
 	</div>
 </section>
 <section class="section wrap">
@@ -14,11 +14,11 @@ get_header(); ?>
 		<div class="prose reveal">
 			<?php while ( have_posts() ) : the_post(); if ( trim( get_the_content() ) ) : the_content(); else : ?>
 				<p class="eyebrow dark"><?php esc_html_e( 'Who we are', 'haramain-retreats' ); ?></p>
-				<h2><?php esc_html_e( 'Faith-led. Purposeful. Age-appropriate.', 'haramain-retreats' ); ?></h2>
-				<p><?php esc_html_e( 'Haramain Retreats delivers the Haramain Youth Development Programme — a 10-day journey in Makkah and Madinah for UK Muslim students aged 12–15.', 'haramain-retreats' ); ?></p>
-				<p><?php esc_html_e( 'Our aim is to help young British Muslims return home with a stronger sense of faith, identity, confidence, independence and social responsibility. Every part of the experience is shaped with care, structure and purpose.', 'haramain-retreats' ); ?></p>
+				<h2><?php esc_html_e( 'Education-led. Purposeful. Age-appropriate.', 'haramain-retreats' ); ?></h2>
+				<p><?php esc_html_e( 'Haramain Retreats delivers the Haramain Youth Development Programme — a 10-day educational journey in Makkah and Madinah for UK Muslim students aged 12–15.', 'haramain-retreats' ); ?></p>
+				<p><?php esc_html_e( 'Our aim is to help young British Muslims return home with a stronger sense of faith, identity, confidence, independence and social responsibility. Every part of the experience is designed with care and educational purpose.', 'haramain-retreats' ); ?></p>
 				<h3><?php esc_html_e( 'What makes the programme different', 'haramain-retreats' ); ?></h3>
-				<p><?php esc_html_e( 'Education comes first. The SECE framework balances Spiritual, Educational, Cultural and Entertainment & Enrichment activities across 10 days — 3 days in Makkah and 7 days in Madinah. Students worship, learn, explore heritage, and build friendships in a safe, supervised environment.', 'haramain-retreats' ); ?></p>
+				<p><?php esc_html_e( 'The SECE framework places education first. Students spend 10 days in Makkah and Madinah immersed in Spiritual, Educational, Cultural and Entertainment & Enrichment activities — balancing worship, learning, heritage and friendship.', 'haramain-retreats' ); ?></p>
 			<?php endif; endwhile; ?>
 		</div>
 		<aside class="side-card reveal">
@@ -32,7 +32,7 @@ get_header(); ?>
 				<li><?php esc_html_e( 'SECE framework: Spiritual, Educational, Cultural, Entertainment & Enrichment', 'haramain-retreats' ); ?></li>
 				<li><?php esc_html_e( 'Safeguarding and parental consent built in', 'haramain-retreats' ); ?></li>
 			</ul>
-			<a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Apply', 'haramain-retreats' ); ?></a>
+			<a class="btn btn-gold" href="<?php echo esc_url( hr_apply_url() ); ?>"><?php esc_html_e( 'Apply Now', 'haramain-retreats' ); ?></a>
 		</aside>
 	</div>
 	<div class="pathway-grid reveal" style="margin-top:2.5rem;">

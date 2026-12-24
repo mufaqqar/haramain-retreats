@@ -38,14 +38,14 @@ function hr_customizer( $wp_customize ) {
 		'hr_email'                 => array( 'Contact email', '' ),
 		'hr_hero_title'            => array( 'Homepage hero title', '10 Days of Faith, Learning, Discovery and Friendship' ),
 		'hr_hero_text'             => array( 'Homepage hero text', 'A Haramain youth development programme in Makkah and Madinah for UK Muslim students aged 12–15 — returning home with stronger faith, identity, confidence, independence and social responsibility.' ),
-		'hr_dates_note'            => array( 'Dates & Prices note', 'Dates and fees are to be confirmed. Register your interest and we will contact you as soon as they are released.' ),
+		'hr_dates_note'            => array( 'Dates & Prices note', 'Term dates and fees are available once confirmed. Register your interest and we will contact you as soon as they are released.' ),
 		'hr_fee_note'              => array( 'What the fee includes (only add confirmed items)', '' ),
 		'hr_safeguarding_contact'  => array( 'Safeguarding contact name/role', '' ),
 		'hr_term_dates'            => array( 'Term dates (editable)', '' ),
 		'hr_fee_amount'            => array( 'Fee amount (editable)', '' ),
 		'hr_scholarship_info'      => array( 'Scholarships / bursaries info (editable)', '' ),
-		'hr_application_form_url'  => array( 'Application form URL', '' ),
 		'hr_apply_url'             => array( 'Apply / register-interest URL (leave blank for Contact page)', '' ),
+		'hr_deposit_info'          => array( 'Deposit and payment details (editable)', '' ),
 	);
 	foreach ( $fields as $key => $field ) {
 		$wp_customize->add_setting( $key, array( 'default' => $field[1], 'sanitize_callback' => 'sanitize_text_field' ) );

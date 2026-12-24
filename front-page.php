@@ -19,7 +19,7 @@ get_header(); ?>
 		</div>
 		<div class="hero-card reveal" aria-label="<?php esc_attr_e( 'Programme summary', 'haramain-retreats' ); ?>">
 			<p class="hero-card-kicker"><?php esc_html_e( 'Your journey starts here', 'haramain-retreats' ); ?></p>
-			<h2><?php esc_html_e( 'Education first. Application only.', 'haramain-retreats' ); ?><br><?php esc_html_e( 'A structured programme of faith, learning and growth — not a trip, not a holiday.', 'haramain-retreats' ); ?></h2>
+			<h2><?php esc_html_e( 'Education first. Application only.', 'haramain-retreats' ); ?><br><?php esc_html_e( 'A structured programme — not a holiday.', 'haramain-retreats' ); ?></h2>
 			<p><?php esc_html_e( 'A carefully structured 10-day journey helping young British Muslims grow in faith, identity, confidence, independence and social responsibility. Places are limited and students must apply to be part of the programme.', 'haramain-retreats' ); ?></p>
 			<dl class="hero-stats">
 				<div><dt>10</dt><dd><?php esc_html_e( 'Days in the Haramain', 'haramain-retreats' ); ?></dd></div>
@@ -92,10 +92,10 @@ get_header(); ?>
 				<span class="city-label"><?php esc_html_e( 'Makkah Al-Mukarramah', 'haramain-retreats' ); ?></span>
 				<h3><?php esc_html_e( 'Makkah — 3 days', 'haramain-retreats' ); ?></h3>
 				<ul>
-					<li><strong><?php esc_html_e( 'Spiritual:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Umrah, worship and reflection' ); ?></li>
-					<li><strong><?php esc_html_e( 'Educational:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'History of Makkah and revelation' ); ?></li>
-					<li><strong><?php esc_html_e( 'Cultural:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Historical heritage visits' ); ?></li>
-					<li><strong><?php esc_html_e( 'Entertainment & Enrichment:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Light group activities' ); ?></li>
+					<li><strong><?php esc_html_e( 'Spiritual:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Worship, reflection and prayer', 'haramain-retreats' ); ?></li>
+					<li><strong><?php esc_html_e( 'Educational:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'History of Makkah and revelation', 'haramain-retreats' ); ?></li>
+					<li><strong><?php esc_html_e( 'Cultural:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Heritage visits', 'haramain-retreats' ); ?></li>
+					<li><strong><?php esc_html_e( 'Entertainment & Enrichment:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Light group activities', 'haramain-retreats' ); ?></li>
 				</ul>
 				<a class="card-link" href="<?php echo esc_url( home_url( '/spiritual-program/' ) ); ?>"><?php esc_html_e( 'Explore the Spiritual programme', 'haramain-retreats' ); ?> <span aria-hidden="true">→</span></a>
 			</article>
@@ -103,10 +103,10 @@ get_header(); ?>
 				<span class="city-label"><?php esc_html_e( 'Al-Madinah Al-Munawwarah', 'haramain-retreats' ); ?></span>
 				<h3><?php esc_html_e( 'Madinah — 7 days', 'haramain-retreats' ); ?></h3>
 				<ul>
-					<li><strong><?php esc_html_e( 'Spiritual:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Worship, Qur\'an and Islamic character' ); ?></li>
-					<li><strong><?php esc_html_e( 'Educational:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Seerah and Arabic language' ); ?></li>
-					<li><strong><?php esc_html_e( 'Cultural:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Museums, historical sites and Saudi culture' ); ?></li>
-					<li><strong><?php esc_html_e( 'Entertainment & Enrichment:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Sports, competitions and creative projects' ); ?></li>
+					<li><strong><?php esc_html_e( 'Spiritual:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Worship, Qur\'an and Islamic character', 'haramain-retreats' ); ?></li>
+					<li><strong><?php esc_html_e( 'Educational:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Seerah and Arabic language', 'haramain-retreats' ); ?></li>
+					<li><strong><?php esc_html_e( 'Cultural:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Museums, historical sites and Saudi culture', 'haramain-retreats' ); ?></li>
+					<li><strong><?php esc_html_e( 'Entertainment & Enrichment:', 'haramain-retreats' ); ?></strong> <?php esc_html_e( 'Sports, competitions and creative projects', 'haramain-retreats' ); ?></li>
 				</ul>
 				<a class="card-link" href="<?php echo esc_url( home_url( '/educational-program/' ) ); ?>"><?php esc_html_e( 'Explore the Educational programme', 'haramain-retreats' ); ?> <span aria-hidden="true">→</span></a>
 			</article>
@@ -128,9 +128,9 @@ get_header(); ?>
 		<span><?php esc_html_e( 'Parental consent', 'haramain-retreats' ); ?></span>
 		<span><?php esc_html_e( 'Age-appropriate learning', 'haramain-retreats' ); ?></span>
 	</div>
-	<p class="trust-note reveal"><?php echo esc_html( hr_option( 'hr_dates_note', 'Full safeguarding details will be published once approved. Dates, fees and inclusions are shared only when confirmed in writing.' ) ); ?></p>
+	<p class="trust-note reveal"><?php esc_html_e( 'Full safeguarding details are available on request. Dates, fees and inclusions are shared only when confirmed in writing.', 'haramain-retreats' ); ?></p>
 	<p class="reveal" style="display:flex;gap:.9rem;flex-wrap:wrap;">
-		<a class="btn btn-primary" href="<?php echo esc_url( home_url( '/dates-prices/' ) ); ?>"><?php esc_html_e( 'Dates & Prices', 'haramain-retreats' ); ?></a>
+		<a class="btn btn-primary" href="<?php echo esc_url( home_url( '/term-dates-prices/' ) ); ?>"><?php esc_html_e( 'Term Dates & Prices', 'haramain-retreats' ); ?></a>
 		<a class="btn btn-outline" href="<?php echo esc_url( home_url( '/faqs/' ) ); ?>"><?php esc_html_e( 'Read FAQs', 'haramain-retreats' ); ?></a>
 	</p>
 </section>
